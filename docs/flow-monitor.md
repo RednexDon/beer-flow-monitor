@@ -23,7 +23,7 @@ all 6 taps. This is the software/electronics component of the project.
 | Microcontroller | **Arduino Mega 2560 Rev3** |
 | USB VID:PID | `2341:0042` |
 | Serial port (macOS) | `/dev/cu.usbmodem2114101` |
-| Display | **Nextion NX8048P050-011C-Y** -- 5" 800x480 capacitive touch TFT, 5V, serial (TTL) interface. Currently connected. |
+| Display | **Nextion NX8048P050-011C-Y** -- 5" 800x480 capacitive touch TFT, 5V, serial TTL. Connected on Serial1 (pins 18/19). See [nextion-display.md](nextion-display.md) |
 | Display (old) | 16x2 I2C LCD (address `0x27`) -- used for early testing |
 | Flow sensors | Hall-effect flow sensors, one per line (model TBD) |
 | Sensor placement | Inline on each beer line |
